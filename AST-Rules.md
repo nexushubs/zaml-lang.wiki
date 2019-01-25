@@ -19,7 +19,7 @@
 | `{BLOCK}`     | ✓    | ✓    | ✓     | `\n\n`        | `{BLOCK}`, `<paragraph>`           |
 | `{INLINE}`    | ✕    | ✓    | ✓     | `N/A`         | `{INLINE}`, `[<ENTITY>]`, `(text)` |
 | `{ENTITY}`    | ✕    | ✓    | ✓     | `N/A`         | only one `(text)`                  |
-| `{ENTITY}`    | ✕    | ✕    | ✕     | `N/A`         | none                               |
+| `(text)`      | ✕    | ✕    | ✕     | `N/A`         | none                               |
 | `<fragment>`  | ✕    | ✕    | ✕     | `N/A`         | any                                |
 
 _Short Names_
