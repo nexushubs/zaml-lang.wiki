@@ -8,6 +8,7 @@
 | `tag`       | `INLINE` | `{INLINE}...{/INLINE}`         | `{INLINE}`    | Inline container               |
 | `entity`    | `<NAME>` | `[...]{<NAME>}`                | `[<NAME>]`    | Entity                         |
 | `text`      | `N/A`    | any text                       | `(text)`      | Plain text                     |
+| `fragment`  | `N/A`    | `N/A`                          | `<fragment>`  | Temporary container            |
 
 ## Rules
 
@@ -19,6 +20,7 @@
 | `{INLINE}`    | ✕    | ✓    | ✓     | `N/A`         | `{INLINE}`, `[<ENTITY>]`, `(text)` |
 | `{ENTITY}`    | ✕    | ✓    | ✓     | `N/A`         | only one `(text)`                  |
 | `{ENTITY}`    | ✕    | ✕    | ✕     | `N/A`         | none                               |
+| `<fragment>`  | ✕    | ✕    | ✕     | `N/A`         | any                                |
 
 _Short Names_
 
