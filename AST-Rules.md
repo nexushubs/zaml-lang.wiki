@@ -1,21 +1,21 @@
 ## Node Types
 
-| type        | name     | source                  | display name  | description                                                    |
-| ----------- | -------- | ----------------------- | ------------- | -------------------------------------------------------------- |
-| `root`      | `N/A`    | `N/A`                   | `<root>`      | Root node                                                      |
-| `tag`       | `BLOCK`  | `{BLOCK}`<br>`{/BLOCK}` | `{BLOCK}`     | Block container wrapping one or more `<paragraph>` / `{BLOCK}` |
-| `paragraph` | `N/A`    | ending with `\n\n`      | `<paragraph>` | Mapping the original paragraph                                 |
-| `tag`       | `INLINE` | `{INLINE}{/INLINE}`     | `{INLINE}`    | Block container inside a `<paragraph>`                         |
-| `entity`    | `<NAME>` | `[...]{<NAME>}`         | `[<NAME>]`    | Entity                                                         |
-| `text`      | `N/A`    | any text                | `(text)`      | Plain text                                                     |
+| type        | name     | source                  | display name  | description                    |
+| ----------- | -------- | ----------------------- | ------------- | ------------------------------ |
+| `root`      | `N/A`    | `N/A`                   | `<root>`      | Root node                      |
+| `tag`       | `BLOCK`  | `{BLOCK}`<br>`{/BLOCK}` | `{BLOCK}`     | Multi paragraph container      |
+| `paragraph` | `N/A`    | `N/A`                   | `<paragraph>` | Mapping the original paragraph |
+| `tag`       | `INLINE` | `{INLINE}{/INLINE}`     | `{INLINE}`    | Inline container               |
+| `entity`    | `<NAME>` | `[...]{<NAME>}`         | `[<NAME>]`    | Entity                         |
+| `text`      | `N/A`    | any text                | `(text)`      | Plain text                     |
 
 ## Rules
 
-| Name          | metadata | attributes | labels | child                              |
-| ------------- | -------- | ---------- | ------ | ---------------------------------- |
-| `<root>`      | ✓        | ✕          | ✕      | `{BLOCK}`, `<paragraph>`           |
-| `<paragraph>` | ✕        | ✕          | ✕      | `{INLINE}`, `[<ENTITY>]`, `(text)` |
-| `{BLOCK}`     | ✓        | ✓          | ✓      | `{BLOCK}`, `<paragraph>`           |
-| `{INLINE}`    | ✕        | ✓          | ✓      | `{INLINE}`, `[<ENTITY>]`, `(text)` |
-| `{ENTITY}`    | ✕        | ✓          | ✓      | only one `(text)`                  |
-| `{ENTITY}`    | ✕        | ✕          | ✕      | none                               |
+| name          | metadata | attributes | labels | source ending | child                              |
+| ------------- | -------- | ---------- | ------ | ------------- | ---------------------------------- |
+| `<root>`      | ✓        | ✕          | ✕      | `N/A`         | `{BLOCK}`, `<paragraph>`           |
+| `<paragraph>` | ✕        | ✕          | ✕      | `\n\n`        | `{INLINE}`, `[<ENTITY>]`, `(text)` |
+| `{BLOCK}`     | ✓        | ✓          | ✓      | `\n\n`        | `{BLOCK}`, `<paragraph>`           |
+| `{INLINE}`    | ✕        | ✓          | ✓      | `N/A`         | `{INLINE}`, `[<ENTITY>]`, `(text)` |
+| `{ENTITY}`    | ✕        | ✓          | ✓      | `N/A`         | only one `(text)`                  |
+| `{ENTITY}`    | ✕        | ✕          | ✕      | `N/A`         | none                               |
