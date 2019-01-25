@@ -13,9 +13,9 @@
 
 | Name          | metadata | attributes | labels | child                              |
 | ------------- | -------- | ---------- | ------ | ---------------------------------- |
-| `<root>`      | ✓        | ˟          | ˟      | `{BLOCK}`, `<paragraph>`           |
-| `<paragraph>` | ˟        | ˟          | ˟      | `{INLINE}`, `[<ENTITY>]`, `(text)` |
+| `<root>`      | ✓        | ✕          | ✕      | `{BLOCK}`, `<paragraph>`           |
+| `<paragraph>` | ✕        | ✕          | ✕      | `{INLINE}`, `[<ENTITY>]`, `(text)` |
 | `{BLOCK}`     | ✓        | ✓          | ✓      | `{BLOCK}`, `<paragraph>`           |
-| `{INLINE}`    | ˟        | ✓          | ✓      | `{INLINE}`, `[<ENTITY>]`, `(text)` |
-| `{ENTITY}`    | ˟        | ✓          | ✓      | only one `(text)`                  |
-| `{ENTITY}`    | ˟        | ˟          | ˟      | none                               |
+| `{INLINE}`    | ✕        | ✓          | ✓      | `{INLINE}`, `[<ENTITY>]`, `(text)` |
+| `{ENTITY}`    | ✕        | ✓          | ✓      | only one `(text)`                  |
+| `{ENTITY}`    | ✕        | ✕          | ✕      | none                               |
